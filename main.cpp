@@ -1,0 +1,24 @@
+#include <iostream> // Library to get inputs and outputs
+using namespace std;
+
+int main()
+{
+
+  int coffeeBronx = 1;
+  int coffeeBrooklyn = 2;
+
+  /*...
+  Write code that will make the variable coffeeBronx the value of coffeeBrooklyn 
+  & the variable of coffeeBrooklyn the value of coffeeBronx.
+  ....*/
+
+  // Swap the variables
+  int temp = coffeeBronx; 
+  coffeeBronx = coffeeBrooklyn; 
+  coffeeBrooklyn = temp;
+
+  std::cout << "coffeeBronx is " << coffeeBronx << " & coffeeBrooklyn is " << coffeeBrooklyn << endl; // Display new values
+
+  return 0;
+  
+}
